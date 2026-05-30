@@ -1,9 +1,10 @@
-console.log("Hello World");
-getAnswer("All signs point to yes!");
+const form = document.querySelector(form);
+form.onSubmit = handleSubmit;
 
-async function getAnswer(customAnwser) {
-    console.log("yes");
-    const data = {  answer: "All signs point to yes!"};
+async function handleSubmit(event) {
+   event.preventDefault();
+   const form = event.target;
+   const data =
     const dataString = new URLSearchParams(data);
     const response = await fetch("https://eightballapi.com" );
     const result = await response.json();
