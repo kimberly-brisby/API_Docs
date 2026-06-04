@@ -7,7 +7,7 @@ async function handleSubmit(lastName) {
     const lastNameForm = lastName.target
     
    const data = {
-    lastame: form.elements.lastname.value
+    lastname: form.elements.lastname.value
     };
     const dataString = new URLSearchParams(data);
     const response = await fetch("https://api.nationalize.io?" + dataString)
